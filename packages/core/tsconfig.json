@@ -1,0 +1,9 @@
+{
+  "extends": "@mediaflare/tsconfig/core",
+  "compilerOptions": {
+    "outDir": "./dist",
+    "jsxImportSource": "hono/jsx",
+    "types": ["@cloudflare/workers-types"]
+  },
+  "include": ["src/**/*"]
+}

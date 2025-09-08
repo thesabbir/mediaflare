@@ -1,0 +1,22 @@
+{
+  "name": "my-news-site",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "build": "tsc -b",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@mediaflare/core": "^0.1.0",
+    "@mediaflare/admin": "^0.1.0"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20250906.0",
+    "@mediaflare/tsconfig": "^0.1.0",
+    "typescript": "^5.9.2",
+    "wrangler": "^4.34.0"
+  }
+}

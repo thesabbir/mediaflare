@@ -1,0 +1,28 @@
+{
+  "name": "@mediaflare/monitoring",
+  "version": "0.0.1",
+  "description": "Monitoring, health checks, audit logging, and error handling for MediaFlare",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "clean": "rm -rf dist",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "hono": "^4.9.6"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20250909.0",
+    "@mediaflare/tsconfig": "workspace:*",
+    "typescript": "^5.9.2"
+  }
+}

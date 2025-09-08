@@ -1,0 +1,40 @@
+{
+  "name": "@mediaflare/admin",
+  "version": "0.0.1",
+  "description": "Admin interface for MediaFlare - Edge-native CMS",
+  "keywords": [
+    "admin",
+    "cms",
+    "cloudflare",
+    "workers",
+    "edge"
+  ],
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "clean": "rm -rf dist",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@mediaflare/core": "workspace:*",
+    "hono": "^4.9.6"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20250909.0",
+    "@mediaflare/tsconfig": "workspace:*",
+    "@types/node": "^24.3.1",
+    "typescript": "^5.9.2"
+  },
+  "peerDependencies": {
+    "@mediaflare/core": "^0.1.0"
+  }
+}

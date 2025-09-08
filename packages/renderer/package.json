@@ -1,0 +1,36 @@
+{
+  "name": "@mediaflare/renderer",
+  "version": "0.0.1",
+  "description": "JSX rendering and CSS utilities for MediaFlare",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./jsx-runtime": {
+      "types": "./dist/jsx-runtime.d.ts",
+      "import": "./dist/jsx-runtime.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "clean": "rm -rf dist",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@mediaflare/seo": "workspace:*",
+    "@unocss/core": "^66.5.1",
+    "@unocss/preset-uno": "^66.5.1",
+    "@unocss/preset-wind": "^66.5.1",
+    "hono": "^4.9.6"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20250909.0",
+    "@mediaflare/tsconfig": "workspace:*",
+    "typescript": "^5.9.2"
+  }
+}

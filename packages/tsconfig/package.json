@@ -1,0 +1,32 @@
+{
+  "name": "@mediaflare/tsconfig",
+  "version": "0.0.1",
+  "description": "Shared TypeScript configuration for MediaFlare projects",
+  "main": "index.js",
+  "files": [
+    "presets/",
+    "*.json"
+  ],
+  "exports": {
+    "./base": "./presets/base.json",
+    "./app": "./presets/app.json",
+    "./cli": "./presets/cli.json",
+    "./core": "./presets/core.json"
+  },
+  "scripts": {
+    "build": "echo \"No build needed - JSON files only\"",
+    "clean": "echo \"No clean needed - JSON files only\""
+  },
+  "keywords": [
+    "typescript",
+    "tsconfig",
+    "mediaflare",
+    "configuration"
+  ],
+  "devDependencies": {
+    "typescript": "^5.9.2"
+  },
+  "peerDependencies": {
+    "typescript": ">=5.0.0"
+  }
+}

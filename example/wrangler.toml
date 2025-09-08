@@ -1,0 +1,27 @@
+name = "mediaflare-example"
+main = "src/app.tsx"
+compatibility_date = "2024-01-01"
+
+[vars]
+JWT_SECRET = "dev-secret-key-change-in-production"
+
+[env.development]
+name = "mediaflare-example-dev"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "mediaflare-db"
+database_id = "3b8055b6-2f6d-49e3-bddc-ae940718bae2"
+
+[[kv_namespaces]]
+binding = "KV"
+id = "local-kv"
+
+[[r2_buckets]]
+binding = "BUCKET"
+bucket_name = "mediaflare-media"
+
+# For local development
+[dev]
+port = 8787
+local_protocol = "http"

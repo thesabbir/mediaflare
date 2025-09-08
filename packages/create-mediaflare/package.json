@@ -1,0 +1,32 @@
+{
+  "name": "create-mediaflare",
+  "version": "0.0.1",
+  "description": "Create new MediaFlare projects",
+  "main": "dist/index.js",
+  "bin": {
+    "create-mediaflare": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "clean": "rm -rf dist"
+  },
+  "keywords": [
+    "mediaflare",
+    "cloudflare",
+    "workers",
+    "cms",
+    "scaffold"
+  ],
+  "dependencies": {
+    "chalk": "^5.6.2",
+    "fs-extra": "^11.3.1",
+    "prompts": "^2.4.2"
+  },
+  "devDependencies": {
+    "@mediaflare/tsconfig": "workspace:*",
+    "@types/fs-extra": "^11.0.4",
+    "@types/prompts": "^2.4.9",
+    "typescript": "^5.9.2"
+  }
+}

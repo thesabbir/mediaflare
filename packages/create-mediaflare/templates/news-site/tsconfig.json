@@ -1,0 +1,3 @@
+{
+  "extends": "@mediaflare/tsconfig/app"
+}

@@ -1,0 +1,9 @@
+{
+  "extends": "@mediaflare/tsconfig/app",
+  "compilerOptions": {
+    "outDir": "./dist",
+    "jsx": "react-jsx",
+    "jsxImportSource": "hono/jsx"
+  },
+  "include": ["src/**/*"]
+}

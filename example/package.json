@@ -1,0 +1,24 @@
+{
+  "name": "example-news-site",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "build": "tsc",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@mediaflare/admin": "workspace:*",
+    "@mediaflare/core": "workspace:*",
+    "hono": "^4.9.6"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20250909.0",
+    "@mediaflare/tsconfig": "workspace:*",
+    "@playwright/test": "^1.55.0",
+    "playwright": "^1.55.0",
+    "wrangler": "^4.34.0"
+  }
+}

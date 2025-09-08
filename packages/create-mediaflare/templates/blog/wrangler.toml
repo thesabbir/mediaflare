@@ -1,0 +1,26 @@
+name = "my-blog"
+main = "src/app.tsx"
+compatibility_date = "2024-01-01"
+
+[vars]
+JWT_SECRET = "dev-secret-key-change-in-production"
+
+[env.development]
+name = "my-blog-dev"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "my-blog-db"
+# database_id = "your-database-id-here"
+
+[[kv_namespaces]]
+binding = "KV"
+# id = "your-kv-namespace-id-here"
+
+[[r2_buckets]]
+binding = "BUCKET"
+bucket_name = "my-blog-media"
+
+[dev]
+port = 8787
+local_protocol = "http"

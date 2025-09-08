@@ -1,0 +1,8 @@
+{
+  "extends": "@mediaflare/tsconfig/cli",
+  "compilerOptions": {
+    "outDir": "./dist"
+  },
+  "include": ["src/**/*"],
+  "exclude": ["dist", "node_modules", "templates"]
+}
